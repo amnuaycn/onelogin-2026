@@ -65,13 +65,3 @@ npm --prefix poc/onelogin/mobile run validate
 ```
 
 ดู [ตารางเทียบข้อกำหนด](docs/requirements-matrix.csv), [API contract](docs/shared-api.md), [provider spike](docs/provider-capabilities.md) และ [หลักฐาน development](docs/development-validation.md)
-
-## ขอบเขตที่ต้องยืนยันจริง
-
-- การลงทะเบียนครั้งแรก, branding ของหน้า SSO และ failure path (Deny/Cancel/Timeout, OTP ผิด) ยังต้องเก็บหลักฐานจาก provider/อุปกรณ์จริง
-- OneLogin Primary อ่าน `default` จาก provider การยืนยันสองอุปกรณ์ต้องแยกจากการนับจำนวน factor
-- OneLogin Number Matching ใช้ Hosted Login; ไม่สร้างเลขเอง
-- VPN Gateway, geographic policy และ Tor blocking เป็น integration/policy ภายนอก ไม่สร้างผลทดสอบจำลองในแอป
-- State/session/audit อยู่ process memory หรือ stdout แบบไม่บันทึกข้อมูลลับ ไม่ใช่ durable production service; restart จะล้าง state ทั้งหมด รายการ commit เป็น demo ไม่มีการเรียกระบบธุรกิจจริง
-- ผลตรวจรับทุกข้อเริ่ม `NOT_RUN` จนผู้ทดสอบลงหลักฐานใหม่ ผล development ที่มี AI ช่วยไม่นับเป็นผลตรวจรับ
-- ระหว่างการตรวจรับที่ข้อกำหนดห้าม AI/agent ให้ทีมทดสอบใช้ source/build/runbook ที่เตรียมไว้และดำเนินการเอง
