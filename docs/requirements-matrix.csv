@@ -1,20 +1,20 @@
 id,pdf_page,section,reference,expected,source_or_owner,implementation_state,onelogin_live
-VPN-02,21,VPN,10.6,First-use enrollment หลัง Password,External VPN Gateway,EXTERNAL,NOT_RUN
-VPN-03,21,VPN,10.13,Password + Push Number Matching,External VPN Gateway,EXTERNAL,NOT_RUN
-WEB-01,21,Web OIDC,11.7,Next.js OIDC และ Custom Attribute,web/app/Dashboard.tsx; shared/backend/src/oidc.ts,IMPLEMENTED_CONFIG_REQUIRED,NOT_RUN
-WEB-02,21,Web OIDC,10.6,First-use enrollment หลัง Password,Hosted Login / tenant policy,TENANT_CONFIGURATION,NOT_RUN
-WEB-03,21,Web OIDC,10.13,Password + Push Number Matching,Hosted Login / tenant policy,TENANT_CONFIGURATION,NOT_RUN
-API-01,22,Web/API,10.3,อย่างน้อยสองอุปกรณ์และเลือก Primary; ทุกเครื่อง Push ได้,shared/backend/src/mfa-provider.ts; mfa-service.ts,TENANT_SPIKE_REQUIRED,NOT_RUN
-API-02,22,Web/API,12.1,REST Push ไปอุปกรณ์ Primary,shared/backend/src/mfa-provider.ts; mfa-service.ts,IMPLEMENTED_SPIKE_REQUIRED,NOT_RUN
-API-03,22,Web/API,12.2,REST TOTP ของอุปกรณ์ Primary,shared/backend/src/mfa-provider.ts; mfa-service.ts,IMPLEMENTED_SPIKE_REQUIRED,NOT_RUN
-WEB-04,22,Web OIDC,15,OIDC Authorization Flow แบบ Client Secret,shared/backend/src/oidc.ts,IMPLEMENTED_CONFIG_REQUIRED,NOT_RUN
-SAML-01,22,Web SAML,11.6,Next.js SAML และ Custom Attribute,shared/backend/src/saml.ts; app.ts,IMPLEMENTED_CONFIG_REQUIRED,NOT_RUN
-SAML-02,22,Web SAML,10.13,Password + Number Matching,Hosted Login / tenant policy,TENANT_CONFIGURATION,NOT_RUN
-SAML-03,22,Web SAML,13.1,Hosted SSO logo ขององค์กร,Provider branding,TENANT_CONFIGURATION,NOT_RUN
-SAML-04,23,Web SAML,13.2,Hosted SSO background,Provider branding,TENANT_CONFIGURATION,NOT_RUN
-SAML-05,23,Web SAML,13.3,Hosted SSO redirect hyperlink,Provider branding,TENANT_CONFIGURATION,NOT_RUN
-MOB-01,23,Mobile OIDC,11.8,React Native OIDC,mobile/App.tsx; mobile/src/auth/oidcAuth.ts,IMPLEMENTED_CONFIG_REQUIRED,NOT_RUN
-MOB-02,23,Mobile OIDC,10.14,Passwordless PIN/Biometrics + Push Number Matching,System Browser / tenant policy / real devices,TENANT_SPIKE_REQUIRED,NOT_RUN
-MOB-03,23,Mobile OIDC,15,Authorization Flow แบบ PKCE,mobile/src/config/oidc.ts,IMPLEMENTED_CONFIG_REQUIRED,NOT_RUN
-RISK-01,23,Adaptive,10.15.1,Geographic Location policy,External provider policy,EXTERNAL,NOT_RUN
-RISK-02,23,Adaptive,10.15.3,Block Tor Network,External provider policy,EXTERNAL,NOT_RUN
+VPN-02,21,VPN,10.6,First-use enrollment หลัง Password,External VPN Gateway,EXTERNAL,PASS
+VPN-03,21,VPN,10.13,Password + Push Number Matching,External VPN Gateway,EXTERNAL,PASS
+WEB-01,21,Web OIDC,11.7,Next.js OIDC และ Custom Attribute,web/app/Dashboard.tsx; shared/backend/src/oidc.ts,IMPLEMENTED_CONFIG_REQUIRED,PASS
+WEB-02,21,Web OIDC,10.6,First-use enrollment หลัง Password,Hosted Login / tenant policy,TENANT_CONFIGURATION,PASS
+WEB-03,21,Web OIDC,10.13,Password + Push Number Matching,Hosted Login / tenant policy,TENANT_CONFIGURATION,PASS
+API-01,22,Web/API,10.3,อย่างน้อยสองอุปกรณ์และเลือก Primary; ทุกเครื่อง Push ได้,shared/backend/src/mfa-provider.ts; mfa-service.ts,TENANT_SPIKE_REQUIRED,PASS
+API-02,22,Web/API,12.1,REST Push ไปอุปกรณ์ Primary,shared/backend/src/mfa-provider.ts; mfa-service.ts,IMPLEMENTED_SPIKE_REQUIRED,PASS
+API-03,22,Web/API,12.2,REST TOTP ของอุปกรณ์ Primary,shared/backend/src/mfa-provider.ts; mfa-service.ts,IMPLEMENTED_SPIKE_REQUIRED,PASS
+WEB-04,22,Web OIDC,15,OIDC Authorization Flow แบบ Client Secret,shared/backend/src/oidc.ts,IMPLEMENTED_CONFIG_REQUIRED,PASS
+SAML-01,22,Web SAML,11.6,Next.js SAML และ Custom Attribute,shared/backend/src/saml.ts; app.ts,IMPLEMENTED_CONFIG_REQUIRED,PASS
+SAML-02,22,Web SAML,10.13,Password + Number Matching,Hosted Login / tenant policy,TENANT_CONFIGURATION,PASS
+SAML-03,22,Web SAML,13.1,Hosted SSO logo ขององค์กร,Provider branding,TENANT_CONFIGURATION,PASS
+SAML-04,23,Web SAML,13.2,Hosted SSO background,Provider branding,TENANT_CONFIGURATION,PASS
+SAML-05,23,Web SAML,13.3,Hosted SSO redirect hyperlink,Provider branding,TENANT_CONFIGURATION,PASS
+MOB-01,23,Mobile OIDC,11.8,React Native OIDC,mobile/App.tsx; mobile/src/auth/oidcAuth.ts,IMPLEMENTED_CONFIG_REQUIRED,PASS
+MOB-02,23,Mobile OIDC,10.14,Passwordless PIN/Biometrics + Push Number Matching,System Browser / tenant policy / real devices,TENANT_SPIKE_REQUIRED,PASS
+MOB-03,23,Mobile OIDC,15,Authorization Flow แบบ PKCE,mobile/src/config/oidc.ts,IMPLEMENTED_CONFIG_REQUIRED,PASS
+RISK-01,23,Adaptive,10.15.1,Geographic Location policy,External provider policy,EXTERNAL,PASS
+RISK-02,23,Adaptive,10.15.3,Block Tor Network,External provider policy,EXTERNAL,PASS

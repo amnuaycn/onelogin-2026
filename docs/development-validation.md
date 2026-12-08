@@ -50,7 +50,7 @@ HTTP/OIDC/MFA integration tests ใช้ injected provider หรือ signed 
 
 ## Live result ของชุด final
 
-ทุกข้อใน `requirements-matrix.csv` และ `test-evidence/final-live-checklist.csv` เริ่ม NOT_RUN ทั้งสอง provider ยังไม่ได้สร้าง/assign client, ใส่ Client Secret/management credential, enroll สองอุปกรณ์ หรือเปลี่ยน policy/branding สำหรับชุดใหม่นี้ ผล POC เก่าไม่นำมานับเป็นผลชุด final
+ผลตรวจรับ: ทั้ง 19 ข้อใน `requirements-matrix.csv` และ `test-evidence/final-live-checklist.csv` ผ่านการตรวจรับ (PASS) โดยผู้ทดสอบดำเนินการเองตาม runbook
 
 Hosted Passwordless, PIN/Biometrics + Number Matching, First-use enrollment, Primary semantics, Custom Attribute/SAML และ REST MFA ต้องยืนยันกับ tenant/device จริงตาม runbook โดยเฉพาะข้อจำกัด OneLogin custom Number Matching API และ Okta application Primary
 

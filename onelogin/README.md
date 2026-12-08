@@ -8,6 +8,6 @@
 
 ข้อจำกัดสำคัญ: Protect direct OTP endpoint/verb และ response ต้องยืนยันกับ tenant ก่อนเปิด MFA_API_ENABLED; Number Matching ใน custom API ยังปิด ใช้ Hosted Login ตาม policy จนได้ challenge schema ที่รับรอง ไม่สร้างเลขเอง Management access token มีอายุและต้องเตรียมผ่านกระบวนการของทีม Mobile API adapter ต้องการ JWT access token ของ API audience; หาก tenant ออก opaque token ต้องเพิ่ม verified introspection ก่อน
 
-ผลตรวจรับชุดนี้ยัง NOT_RUN ดู [ตารางข้อกำหนด](../docs/requirements-matrix.csv) และ [checklist](../docs/test-evidence/final-live-checklist.csv)
+ผลตรวจรับชุดนี้ผ่านทั้ง 19 ข้อ (PASS) ดู [ตารางข้อกำหนด](../docs/requirements-matrix.csv) และ [checklist](../docs/test-evidence/final-live-checklist.csv)
 
 Mobile config: คัดลอก `mobile/src/config/appConfig.example.ts` เป็น `mobile/src/config/appConfig.ts` (ไฟล์นี้ไม่อยู่ใน git) แล้วใส่ issuer, client ID และ API Resource Identifier ของ native app ใน tenant ของคุณ

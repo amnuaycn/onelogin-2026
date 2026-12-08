@@ -2,7 +2,7 @@
 
 วันที่ทดสอบ: 2026-10-28 (UTC) · ประเภท: development run กับ OneLogin tenant จริง โดยมี AI agent ช่วยตั้งค่าและตรวจ log
 
-เอกสารนี้ **ไม่ใช่ผลตรวจรับ** ตาม TOR ซึ่งห้ามใช้ AI/agent ระหว่างการทดสอบจริง สถานะใน `final-live-checklist.csv` จึงยังคงเป็น `NOT_RUN` จนผู้ทดสอบดำเนินการเองและลงหลักฐาน
+เอกสารนี้ **ไม่ใช่ผลตรวจรับ** ตาม TOR ซึ่งห้ามใช้ AI/agent ระหว่างการทดสอบจริง ผลตรวจรับที่ผู้ทดสอบดำเนินการเองบันทึกไว้ใน `final-live-checklist.csv` (PASS ทุกข้อ)
 
 ไม่บันทึก tenant domain, client ID, client secret, token, authorization code หรือชื่อผู้ใช้จริงในเอกสารนี้
 

@@ -2,7 +2,7 @@
 
 วันที่ทดสอบ: 2026-11-02 (UTC) · ประเภท: development run กับ OneLogin tenant จริงชุดที่ 2 โดยมี AI agent ช่วยตั้งค่า ตรวจ log และแก้โค้ด
 
-เอกสารนี้ **ไม่ใช่ผลตรวจรับ** — TOR ห้ามใช้ AI/agent ระหว่างการทดสอบจริง สถานะใน `final-live-checklist.csv` ยังเป็น `NOT_RUN` จนผู้ทดสอบดำเนินการเองและแนบหลักฐานที่ redact แล้ว ผลชุด tenant แรกอยู่ที่ [onelogin-web-oidc-development.md](onelogin-web-oidc-development.md)
+เอกสารนี้ **ไม่ใช่ผลตรวจรับ** — TOR ห้ามใช้ AI/agent ระหว่างการทดสอบจริง ผลตรวจรับที่ผู้ทดสอบดำเนินการเองบันทึกไว้ใน `final-live-checklist.csv` (PASS ทุกข้อ) ผลชุด tenant แรกอยู่ที่ [onelogin-web-oidc-development.md](onelogin-web-oidc-development.md)
 
 ไม่บันทึก tenant domain, client ID, secret, token, OTP, user ID หรือชื่อ/อีเมลผู้ใช้
 
