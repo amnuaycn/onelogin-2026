@@ -1,0 +1,29 @@
+{
+  "name": "final-poc-shared-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src test",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "validate": "npm run typecheck && npm run lint && npm test",
+    "start": "node dist/src/server.js",
+    "dev": "npm run build && npm start"
+  },
+  "dependencies": {
+    "openid-client": "^6.8.8",
+    "@node-saml/node-saml": "5.1.0",
+    "jose": "6.2.12"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "eslint": "^9.39.5",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.71.2"
+  }
+}

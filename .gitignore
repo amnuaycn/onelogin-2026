@@ -1,0 +1,44 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Dependencies
+**/node_modules/
+
+# Secrets and local config (only .env.example is committed)
+**/.env
+**/.env.*
+!**/.env.example
+**/certificates/
+*.pem
+*.key
+*.p8
+*.p12
+*.keystore
+*.jks
+*.mobileprovision
+**/.xcode.env.local
+**/local.properties
+
+# Logs
+**/.logs/
+*.log
+
+# Build output
+**/dist/
+**/build/
+**/coverage/
+**/.next/
+**/*.tsbuildinfo
+**/next-env.d.ts
+**/Pods/
+**/vendor/bundle/
+**/.gradle/
+**/.cxx/
+**/DerivedData/
+**/xcuserdata/
+**/.expo/
+
+# Tenant-specific mobile config (copy from appConfig.example.ts)
+onelogin/mobile/src/config/appConfig.ts

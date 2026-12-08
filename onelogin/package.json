@@ -1,0 +1,9 @@
+{
+  "name": "onelogin-final-poc",
+  "private": true,
+  "scripts": {
+    "backend": "npm --prefix backend run dev",
+    "web": "npm --prefix web run dev",
+    "validate": "npm --prefix backend run validate && npm --prefix web run validate && npm --prefix mobile run validate"
+  }
+}

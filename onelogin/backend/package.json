@@ -1,0 +1,11 @@
+{
+  "name": "onelogin-final-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm --prefix ../../shared/backend run build",
+    "validate": "npm --prefix ../../shared/backend run validate",
+    "start": "node --env-file-if-exists=.env.local start.mjs",
+    "dev": "npm run build && npm start"
+  }
+}
